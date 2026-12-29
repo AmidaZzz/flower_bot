@@ -3,7 +3,7 @@ import os, math
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 import telebot
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "ВСТАВЬ_ТОКЕН_СЮДА")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9275413196:AAFGo_p1wSiBGTovbNkUctFR61GstmNHtE8")
 bot = telebot.TeleBot(BOT_TOKEN)
 
 W = H = 480
